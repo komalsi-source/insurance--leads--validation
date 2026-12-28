@@ -1,0 +1,10 @@
+lead_id,name,age,email,phone_number,plan_type,error_reason
+7,Rahul Mehta,35,rahul.gmail.com,9876543216,Vehicle,Invalid email
+9,Aditya Roy,-5,aditya@gmail.com,9876543218,Health,Invalid age
+10,Kavya Mishra,200,kavya@gmail.com,9876543219,Life,Invalid age
+12,,30,missingname@gmail.com,9876543221,Health,Missing name
+14,Manish Yadav,33,manishgmail.com,9876543223,Vehicle,Invalid email
+15,Riya Sharma,24,riya@gmail.com,,Health,Missing phone_number
+18,Aman Khan,17,aman@gmail.com,9876543227,Vehicle,Invalid age
+20,Varun Joshi,31,varun@gmail.com,9876543229,,Missing plan_type
+24,Raj Kapoor,48,rajkapoor.com,9876543233,Vehicle,Invalid email

@@ -1,0 +1,31 @@
+lead_id,name,age,email,phone_number,plan_type
+1,Aarav Sharma,25,aarav@gmail.com,9876543210,Health
+2,Priya Singh,32,priya@gmail.com,9876543211,Life
+3,Rohan Verma,45,rohan@gmail.com,9876543212,Vehicle
+4,Ananya Gupta,28,ananya@gmail.com,9876543213,Health
+5,Vikram Kumar,51,vikram@gmail.com,9876543214,Life
+6,Neha Patel,22,neha@gmail.com,9876543215,Health
+7,Rahul Mehta,35,rahul.gmail.com,9876543216,Vehicle
+8,Simran Kaur,19,simran@gmail.com,9876543217,Life
+9,Aditya Roy,-5,aditya@gmail.com,9876543218,Health
+10,Kavya Mishra,200,kavya@gmail.com,9876543219,Life
+11,Arjun Das,40,arjun@gmail.com,9876543220,Vehicle
+12,,30,missingname@gmail.com,9876543221,Health
+13,Sneha Jain,27,sneha@gmail.com,9876543222,Life
+14,Manish Yadav,33,manishgmail.com,9876543223,Vehicle
+15,Riya Sharma,24,riya@gmail.com,,Health
+16,Karan Malhotra,29,karan@gmail.com,9876543225,Life
+17,Pooja Verma,38,pooja@gmail.com,9876543226,Health
+18,Aman Khan,17,aman@gmail.com,9876543227,Vehicle
+19,Divya Rao,42,divya@gmail.com,9876543228,Life
+20,Varun Joshi,31,varun@gmail.com,9876543229,
+21,Ishita Bose,26,ishita@gmail.com,9876543230,Health
+22,Dev Malhotra,36,dev@gmail.com,9876543231,Life
+23,Meera Nair,21,meera@gmail.com,9876543232,Health
+24,Raj Kapoor,48,rajkapoor.com,9876543233,Vehicle
+25,Tanya Sinha,34,tanya@gmail.com,9876543234,Life
+26,Akash Gupta,39,akash@gmail.com,9876543235,Health
+27,Shreya Das,23,shreya@gmail.com,9876543236,Vehicle
+28,Harsh Jain,55,harsh@gmail.com,9876543237,Life
+29,Nidhi Agarwal,28,nidhi@gmail.com,9876543238,Health
+30,Sahil Khan,44,sahil@gmail.com,9876543239,Vehicle
